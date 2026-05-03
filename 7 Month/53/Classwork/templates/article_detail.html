@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+{{ article.title }}
+{{ article.text }}
+
+{% for comment in article.comments.all %}
+    <div>{{ comment.text }}</div>
+    <div>{{ comment.author }}</div>
+
+{% endfor %}
+
+
+</body>
+</html>

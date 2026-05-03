@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Avengers",
+        "ratings": {
+            "jack": 9,
+            "john": 4
+        }
+    },
+    {
+        "name": "Dune4",
+        "ratings": {}
+    },
+    {
+        "name": "Iron Man",
+        "ratings": {
+            "jack": 2,
+            "john": 1
+        }
+    },
+    {
+        "name": "Method Man",
+        "ratings": {
+            "jack": 3,
+            "john": 2
+        }
+    }
+]

@@ -1,0 +1,18 @@
+.content {
+    background-color: darkcyan;
+}
+div p span {
+   font-style: italic;
+}
+.li-one{
+    font-size: small;
+    font-family: 'Times New Roman', Times, serif;
+}
+.image{
+    display: inline-block;
+    padding: 10px;
+}
+.button{
+    text-decoration: none
+    color(xyx rgb(154, 21, 21)
+}

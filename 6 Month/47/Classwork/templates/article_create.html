@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+	<form action="/articles/add/" method="POST">
+        {% csrf_token %}
+
+        <label>Title:</label>
+        <br>
+        <input type="text" name="title">
+        <br>
+
+
+        <label>Text:</label>
+        <br>
+        <input type="text" name="text">
+        <br>
+
+        <label>Author:</label>
+        <br>
+        <input type="text" name="author">
+        <br>
+
+        <input type="submit" value="Send">
+    </form>
+{% endblock %}

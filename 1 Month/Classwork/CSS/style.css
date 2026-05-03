@@ -1,0 +1,16 @@
+* {
+    color: crimson;
+}
+h1 {
+    color: chartreuse;
+}
+h1 a{
+    text-decoration: none;
+}
+.my-class{
+    text-decoration: none;
+    color: darkcyan;
+}
+#my-id{
+    color: deeppink;
+}

@@ -1,0 +1,4 @@
+Apple, 500
+Bananas, 700
+Oranges, 1000
+Peaches, 1200

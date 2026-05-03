@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/articles/add/" method="POST">
+    {% csrf_token %}
+
+    <label>Title:</label>
+    <br>
+    <input type="text" name="title">
+    <br>
+
+
+    <label>Text:</label>
+    <br>
+    <input type="text" name="text">
+    <br>
+
+    <label>Author:</label>
+    <br>
+    <input type="text" name="author">
+    <br>
+
+    <input type="submit" value="Send">
+</form>
+
+</body>
+</html>

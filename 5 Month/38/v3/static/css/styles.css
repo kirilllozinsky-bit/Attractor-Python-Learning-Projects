@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+.hat {
+    background-color: #02918c;
+    height: 62px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.container {
+    margin: 0 auto;
+    object-fit: cover;
+}
+
+
+.logo {
+    width: 1008px;
+    margin: auto auto;
+    object-fit: cover;
+    padding: 0.8% 0;
+}
+
+.promo {
+    object-fit: cover;
+    width: 100%;
+}
+
+.about-me {
+    width: 1008px;
+    max-width: fit-content;
+    margin: 3% auto;
+    object-fit: cover;
+}
+
+.about-me-title {
+    color: #02918c;
+    text-align: center;
+    font-size: 46px;
+    text-transform: uppercase;
+    line-height: 2;
+    object-fit: cover;
+}
+
+.about-me-text {
+    color: #7e8287;
+    text-align: center;
+    font-size: 16px;
+    line-height: 3;
+    object-fit: cover;
+}
+
+.items-container {
+    width: 1008px;
+    margin: 100px auto;
+}
+
+.item-img {
+    display: inline;
+    margin: 10.5%;
+}
+
+.item-title {
+    display: inline-block;
+    margin: 0 5.6%;
+    font-weight: bold;
+    color: #7e8287;
+    text-align: center;
+    font-size: 18px;
+}
+
+.item-text {
+    display: inline-block;
+    text-align: center;
+    font-size: 14px;
+    color: #7e8287;
+    line-height: 21px;
+    width: 225px;
+    margin: 5px;
+}
+
+.footer {
+    background-color: #000;
+    height: 79px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.footer-text {
+    text-align: center;
+    color: #7e8287;
+    font-size: 12px;
+    padding: 1.7% 0;
+    text-transform: uppercase;
+}

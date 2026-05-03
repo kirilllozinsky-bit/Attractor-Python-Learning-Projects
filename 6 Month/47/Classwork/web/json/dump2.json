@@ -1,0 +1,56 @@
+[
+{
+  "model": "web.article",
+  "pk": 1,
+  "fields": {
+    "title": "Koks is crying baby",
+    "text": "Life is very beautiful",
+    "author": "Bob Kelse",
+    "type": "Documentary",
+    "created_at": "2026-02-15T15:55:14.125Z",
+    "updated_at": "2026-02-15T16:13:47.402Z"
+  }
+},
+{
+  "model": "web.article",
+  "pk": 2,
+  "fields": {
+    "title": "Life is shit",
+    "text": "Kelso is a liar, live IS SHITT!!!",
+    "author": "Koks",
+    "type": "Documentary",
+    "created_at": "2026-02-15T16:04:58.137Z",
+    "updated_at": "2026-02-15T16:04:58.137Z"
+  }
+},
+{
+  "model": "web.article",
+  "pk": 3,
+  "fields": {
+    "title": "Hello Sultan, how are you",
+    "text": "asdasdasd",
+    "author": "Koks",
+    "type": "Documentary",
+    "created_at": "2026-02-15T16:18:59.994Z",
+    "updated_at": "2026-02-15T16:31:19.861Z"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$TMB9XGxOPL1brU3X7RnlCa$5g5sOafto1fuTwkNmgn7oO4wI6rktkxZyYvGMRNVWc4=",
+    "last_login": "2026-02-15T16:27:23.597Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "asd@asd.asd",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-02-15T16:24:55.109Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]

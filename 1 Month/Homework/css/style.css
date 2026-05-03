@@ -1,0 +1,14 @@
+.myclass{
+    font-size: 40px;
+    color: indigo;
+}
+
+div {color: rgb(204, 204, 19);} 
+
+p span {text-decoration: underline;}
+
+.welcome-class {
+    background-color: gray;
+    font-style: italic;
+}
+

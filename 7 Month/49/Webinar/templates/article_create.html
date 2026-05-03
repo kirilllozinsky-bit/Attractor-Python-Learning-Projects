@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!--	<form action="/articles/add/" method="POST">-->
+<!--        {% csrf_token %}-->
+
+<!--        <label>Title:</label>-->
+<!--        <br>-->
+<!--        <input type="text" name="title">-->
+<!--        <br>-->
+
+
+<!--        <label>Text:</label>-->
+<!--        <br>-->
+<!--        <input type="text" name="text">-->
+<!--        <br>-->
+
+<!--        <label>Author:</label>-->
+<!--        <br>-->
+<!--        <input type="text" name="author">-->
+<!--        <br>-->
+
+<!--        <label for="StatusSelect">Status:</label>-->
+<!--        <br>-->
+
+<!--        <select name="status" id="StatusSelect">-->
+<!--                {% for choice in status_choices %}-->
+<!--                        <option value ="{{ choice.1 }}">{{ choice.0 }}</option>-->
+<!--        </select>-->
+<!--                {% endfor %}-->
+<!--        <input type="submit" value="Send">-->
+<!--    </form>-->
+    <form action="/articles/add/" method="POST">
+        {% csrf_token %}
+
+        {% for error in form.non_field_errors %}
+            <div class="alert alert_danger">{{ error }}</div>
+        {% endfor %}
+
+        {% for field in form %}
+            {% if field.errors %}
+                {% for error in field.errors %}
+                    <div class="alert alert_danger">
+                        {{ error }}
+                    </div>
+                {% endfor %}
+            {% endif %}
+
+            <p class="mt-3"></p>
+
+            {{ field.label_tag }}
+            {{ field }}
+        {% endfor %}
+
+        <input type="submit" value="Send">
+    </form>
+{% endblock %}
